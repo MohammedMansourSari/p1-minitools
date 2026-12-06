@@ -4,3 +4,5 @@ mnl
 mhead
 mhex
 *.o
+*.swp
+primer/count_demo
