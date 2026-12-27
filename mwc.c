@@ -1,12 +1,12 @@
-#include <stdio.h>
 #include <ctype.h>
+#include <stdio.h>
 
-enum {OUT, IN};
+enum { OUT, IN };
 
 int main(void)
 {
     int state = OUT;
-    unsigned long long  lines = 0, words = 0, bytes = 0;
+    unsigned long long lines = 0, words = 0, bytes = 0;
     int c;
 
     while ((c = getchar()) != EOF) {
@@ -23,7 +23,6 @@ int main(void)
             }
             state = IN;
         }
-        
     }
 
     printf("%llu %llu %llu\n", lines, words, bytes);
