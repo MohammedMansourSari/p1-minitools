@@ -37,6 +37,6 @@ or test all tools at once with:
 
 ## Help
 
-If you have any questions regarding this repo or any other work of mine or have a general question about C or Linux feel free to contact me. [LinkedIn](www.linkedin.com/in/mohammedmansoursary)
+If you have any questions regarding this repo or any other work of mine or have a general question about C or Linux feel free to contact me. [LinkedIn](https://www.linkedin.com/in/mohammedmansoursary)
 
 
