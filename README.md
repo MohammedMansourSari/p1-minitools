@@ -1,6 +1,6 @@
-## Linux Minitools in C
+# Linux Minitools in C
 
-Simple Linux tools written in C for learning. New commers to C and Linux can use these tools as a reference for their learning process. 
+Simple Linux tools written in C for learning. Newcomers to C and Linux can use these tools as a reference for their learning process. 
 
 
 | Tool | Description |
@@ -32,7 +32,7 @@ or test all tools at once with:
 
 ## What I learned
 
-- A program that solves the problem isn't complete. It needs to handle and report errors in a standard way that can work with other programs. So I applied this idea in mhead by manually flushing.
+- A program that solves the problem isn't complete. It needs to handle and report errors in a standard way that can work with other programs. So I applied this idea in mhead by manually flushing and returning 1 in case of error.
 - To solve a new problem I must think fresh. Assuming that a problem is similar to another problem I solved before narrows my thinking to the first problem.
 
 ## Help

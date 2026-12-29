@@ -5,4 +5,5 @@ mhead
 mhex
 *.o
 *.swp
-primer/count_demo
+primer/
+PRIMER.md
